@@ -154,7 +154,7 @@ Prices are **per 1 million tokens** (input / output), in **US Dollars (USD $)**.
 | **Perplexity** | sonar-pro | $3.00 / $15.00 (+ search fees) | Paid key | [perplexity.ai](https://docs.perplexity.ai) |
 | **xAI (Grok)** | grok-3 | $3.00 / $15.00 | Paid key | [x.ai/api](https://x.ai/api) |
 
-_All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-02 10:04 UTC · auto-refreshes every 2 hours_
 <!-- PRICING:END -->
 
 <!-- MODELS:START -->
@@ -189,7 +189,7 @@ _All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes e
 | Anthropic | `claude-3-opus` | see provider site |
 | Anthropic | `claude-3-sonnet` | see provider site |
 | Anthropic | `claude-3-haiku` | see provider site |
-| Google Gemini | `gemini-2.5-flash` | **FREE tier** (paid: $0.30 / $2.50) |
+| Google Gemini | `gemini-2.5-flash` | **FREE** (with free key) |
 | Google Gemini | `gemini-2.5-flash-lite` | **FREE tier** (paid: $0.10 / $0.40) |
 | Google Gemini | `gemini-2.0-flash` | **FREE** (with free key) |
 | Google Gemini | `gemini-2.0-flash-lite` | **FREE** (with free key) |
@@ -197,7 +197,7 @@ _All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes e
 | Google Gemini | `gemini-1.5-flash` | **FREE** (with free key) |
 | Google Gemini | `gemini-1.5-flash-8b` | **FREE** (with free key) |
 | Google Gemini | `gemma-3-27b-it` | **FREE tier** (paid: $0.08 / $0.45) |
-| Google Gemini | `gemini-2.5-pro` | $1.25 / $10.00 |
+| Google Gemini | `gemini-2.5-pro` | see provider site |
 | Google Gemini | `gemini-1.5-pro` | see provider site |
 | Ollama (local) | `llama3.3` | **FREE — No API Key needed** |
 | Ollama (local) | `llama3.2` | **FREE — No API Key needed** |
@@ -312,8 +312,8 @@ _All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes e
 | OpenRouter | `openai/gpt-4.1` | $2.00 / $8.00 |
 | OpenRouter | `anthropic/claude-sonnet-4` | see provider site |
 | OpenRouter | `anthropic/claude-opus-4` | see provider site |
-| OpenRouter | `google/gemini-2.5-pro` | $1.25 / $10.00 |
-| OpenRouter | `google/gemini-2.5-flash` | $0.30 / $2.50 |
+| OpenRouter | `google/gemini-2.5-pro` | see provider site |
+| OpenRouter | `google/gemini-2.5-flash` | see provider site |
 | OpenRouter | `x-ai/grok-4` | see provider site |
 | OpenRouter | `deepseek/deepseek-chat-v3-0324` | $0.25 / $1.00 |
 | OpenRouter | `moonshotai/kimi-k3` | $0.19 / $16.00 |
@@ -349,7 +349,7 @@ _All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes e
 | GLM (Zhipu AI) | `glm-4v-plus` | see provider site |
 | GLM (Zhipu AI) | `glm-z1-air` | see provider site |
 
-_All prices in USD ($) · Last updated: 2026-12-01 10:22 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-02 10:04 UTC · auto-refreshes every 2 hours_
 
 </details>
 <!-- MODELS:END -->

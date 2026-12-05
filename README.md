@@ -154,7 +154,7 @@ Prices are **per 1 million tokens** (input / output), in **US Dollars (USD $)**.
 | **Perplexity** | sonar-pro | $3.00 / $15.00 (+ search fees) | Paid key | [perplexity.ai](https://docs.perplexity.ai) |
 | **xAI (Grok)** | grok-3 | $3.00 / $15.00 | Paid key | [x.ai/api](https://x.ai/api) |
 
-_All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-05 21:42 UTC · auto-refreshes every 2 hours_
 <!-- PRICING:END -->
 
 <!-- MODELS:START -->
@@ -171,7 +171,7 @@ _All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes e
 | OpenAI | `gpt-4.1-nano` | $0.10 / $0.40 |
 | OpenAI | `gpt-4.5-preview` | see provider site |
 | OpenAI | `gpt-4-turbo` | see provider site |
-| OpenAI | `gpt-4` | $30.00 / $60.00 |
+| OpenAI | `gpt-4` | see provider site |
 | OpenAI | `gpt-3.5-turbo` | see provider site |
 | OpenAI | `o1` | see provider site |
 | OpenAI | `o1-mini` | see provider site |
@@ -264,7 +264,7 @@ _All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes e
 | Together AI | `DeepSeek-V3` | $0.25 / $1.00 |
 | Together AI | `DeepSeek-R1` | see provider site |
 | Together AI | `Mixtral-8x7B-Instruct` | see provider site |
-| Together AI | `Mixtral-8x22B-Instruct` | $2.00 / $6.00 |
+| Together AI | `Mixtral-8x22B-Instruct` | see provider site |
 | Together AI | `Mistral-Small-24B-Instruct` | $0.05 / $0.08 |
 | Together AI | `gemma-2-27b-it` | $0.65 / $0.65 |
 | Fireworks | `llama-v3p3-70b-instruct` | $0.59 / $0.79 |
@@ -279,7 +279,7 @@ _All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes e
 | Fireworks | `qwq-32b` | see provider site |
 | Fireworks | `deepseek-v3` | $0.25 / $1.00 |
 | Fireworks | `deepseek-r1` | see provider site |
-| Fireworks | `mixtral-8x22b-instruct` | $2.00 / $6.00 |
+| Fireworks | `mixtral-8x22b-instruct` | see provider site |
 | Fireworks | `mistral-small-24b-instruct` | $0.05 / $0.08 |
 | Perplexity | `sonar` | $1.00 / $1.00 |
 | Perplexity | `sonar-pro` | $3.00 / $15.00 |
@@ -349,7 +349,7 @@ _All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes e
 | GLM (Zhipu AI) | `glm-4v-plus` | see provider site |
 | GLM (Zhipu AI) | `glm-z1-air` | see provider site |
 
-_All prices in USD ($) · Last updated: 2026-12-05 12:55 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-05 21:42 UTC · auto-refreshes every 2 hours_
 
 </details>
 <!-- MODELS:END -->

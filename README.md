@@ -154,7 +154,7 @@ Prices are **per 1 million tokens** (input / output), in **US Dollars (USD $)**.
 | **Perplexity** | sonar-pro | $3.00 / $15.00 (+ search fees) | Paid key | [perplexity.ai](https://docs.perplexity.ai) |
 | **xAI (Grok)** | grok-3 | $3.00 / $15.00 | Paid key | [x.ai/api](https://x.ai/api) |
 
-_All prices in USD ($) · Last updated: 2026-12-11 01:04 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-11 17:37 UTC · auto-refreshes every 2 hours_
 <!-- PRICING:END -->
 
 <!-- MODELS:START -->
@@ -176,8 +176,8 @@ _All prices in USD ($) · Last updated: 2026-12-11 01:04 UTC · auto-refreshes e
 | OpenAI | `o1` | see provider site |
 | OpenAI | `o1-mini` | see provider site |
 | OpenAI | `o1-pro` | see provider site |
-| OpenAI | `o3` | $2.00 / $8.00 |
-| OpenAI | `o3-pro` | $20.00 / $80.00 |
+| OpenAI | `o3` | see provider site |
+| OpenAI | `o3-pro` | see provider site |
 | OpenAI | `o3-mini` | see provider site |
 | OpenAI | `o4-mini` | see provider site |
 | Anthropic | `claude-opus-4` | see provider site |
@@ -349,7 +349,7 @@ _All prices in USD ($) · Last updated: 2026-12-11 01:04 UTC · auto-refreshes e
 | GLM (Zhipu AI) | `glm-4v-plus` | see provider site |
 | GLM (Zhipu AI) | `glm-z1-air` | see provider site |
 
-_All prices in USD ($) · Last updated: 2026-12-11 01:04 UTC · auto-refreshes every 2 hours_
+_All prices in USD ($) · Last updated: 2026-12-11 17:37 UTC · auto-refreshes every 2 hours_
 
 </details>
 <!-- MODELS:END -->
